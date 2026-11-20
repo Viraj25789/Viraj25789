@@ -1,40 +1,51 @@
-## Welcome To My Place 👋
+# Hi, I'm Viraj Parmar 👋
 
-# Hi, I'm a Python Developer & Data Enthusiast 
-I am a logical, process-driven software engineer focused on backend architecture, data analysis, and 
-exploring AI/ML applications. I build tools that automate workflows and solve practical problems.
+**Python Developer | Data Analytics | Applied AI/ML**
 
-### Tech Stack & Tools
-* **Languages:** Python, SQL, JavaScript, HTML/CSS, PHP
-* **Data Science & ML:** Pandas, NumPy, Matplotlib (Exploring: PyTorch, Hugging Face)
-* **Frameworks & Libraries:** FastAPI, Pydantic, Tailwind CSS, Bootstrap
-* **Databases:** MySQL, MongoDB
-* **Tools:** Git, GitHub, VSCode, Docker
-  
-<!-- ### Featured Projects
-* **[Project Name]** - *Currently in Development* 
- * *Description:* [1-2 sentence description of what it does and the problem it solves].
- * *Tech Stack:* [e.g., Python, FastAPI, MySQL]
-* *(More projects coming soon as I build out my portfolio)* 
--->
-  
-### Professional Experience
-* **Python Developer Intern** @ Softwings Infotech 
- * Developed a recommendation system and gained hands-on experience in production 
-environments, team collaboration, and delivering modular tasks on deadline.
+I build practical Python applications that work with data, automate tasks, and explore machine-learning and AI workflows. My portfolio focuses on data analysis, SQL, Python applications, machine-learning fundamentals, APIs, web scraping, and retrieval-augmented generation (RAG).
 
- **Let's Connect:** https://www.linkedin.com/in/viraj25789/
-<!--
-**Viraj25789/Viraj25789** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in entry-level opportunities in **Python development, Data Analytics, and applied AI/ML**.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it demonstrates |
+|---|---|
+| [Python, Data Analytics & AI/ML Portfolio](https://github.com/Viraj25789/Ai-Ml) | Data pipelines, SQL analytics, machine learning, RAG, and recommendation systems |
+| [Store Analytics](https://github.com/Viraj25789/Store-Analytics) | Sales KPIs, data cleaning, monthly trends, profit analysis, and a trend-based forecast |
+| [FinFlow](https://github.com/Viraj25789/FinFlow) | Flask application for income, expenses, budgets, and savings goals |
+| [Bookstall World](https://github.com/Viraj25789/Bookstall-World) | Flask bookstore with cart, inventory, orders, and recommendation logic |
+| [CineMagic](https://github.com/Viraj25789/CineMagic) | PHP/MySQL movie booking workflow with seat selection and transactional reservations |
+
+More practice and smaller experiments are available in [Learnings](https://github.com/Viraj25789/Learnings).
+
+## Skills
+
+- **Programming:** Python, SQL
+- **Data analysis:** Pandas, NumPy, Matplotlib, data cleaning, exploratory analysis
+- **Databases:** SQLite, MySQL
+- **Machine learning:** Scikit-learn fundamentals, classification, regression, model evaluation
+- **AI workflows:** Embeddings, vector similarity search, RAG, LLM API integration
+- **Data collection:** REST APIs, web scraping, CSV/JSON processing
+- **Applications:** Streamlit, Flask
+- **Development tools:** Git, GitHub, VS Code, GitHub Actions
+
+I also have project experience with JavaScript, HTML/CSS, PHP, and Bootstrap.
+
+## Experience
+
+**Python Developer Intern — Softwings Infotech**
+
+Contributed to recommendation-system development and worked in a collaborative software-development environment.
+
+## How I approach projects
+
+- Start with a clear problem and understand the input data.
+- Validate and clean data before analysis or model training.
+- Keep code modular and explainable.
+- Add tests for important logic and document how to run each project.
+- Be clear about assumptions, limitations, and what is not yet production-ready.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/viraj25789/)
+- [GitHub](https://github.com/Viraj25789)
