@@ -1,5 +1,7 @@
 # Viraj Parmar
 
+![Portfolio website checks](https://github.com/Viraj25789/Viraj25789/actions/workflows/validate-site.yml/badge.svg)
+
 **Python Development · Data Analytics · Applied AI/ML**
 
 I build practical applications and experiments using Python, data tools and web technologies. I enjoy working through a problem, understanding the data, and turning the result into something that can be tested and used.
