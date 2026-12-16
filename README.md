@@ -20,11 +20,11 @@ Use the [Windows project setup guide](PROJECT_RUN_GUIDE.md) for beginner-friendl
 
 | Project | What it does | Main tools |
 |---|---|---|
-| [RetailIQ](https://github.com/Viraj25789/Ai-Ml/tree/main/Data-Analytics/RetailIQ) | Retail dashboard, SQL reporting, customer segmentation and four documented development versions | Python, SQL, Streamlit, Pandas |
+| [RetailIQ](https://github.com/Viraj25789/Ai-Ml/tree/main/Data-Analytics/RetailIQ) · [Live demo](https://3n8ydxzcetya44d2igw85x.streamlit.app/) | Retail dashboard, SQL reporting, customer segmentation and four documented development versions | Python, SQL, Streamlit, Pandas |
 | [Store Analytics](https://github.com/Viraj25789/Store-Analytics) | Sales and profit dashboard with trends, category analysis and a simple baseline forecast | Flask, Pandas, Plotly |
 | [FinFlow](https://github.com/Viraj25789/FinFlow) | Personal finance tracker for expenses, income, budgets and savings goals | Flask, SQLite, SQLAlchemy |
 | [Bookstall World](https://github.com/Viraj25789/Bookstall-World) | Bookstore demo with search, cart, inventory, orders and basic recommendation logic | Flask, SQLAlchemy, PostgreSQL |
-| [VidBrain](https://github.com/Viraj25789/Ai-Ml/tree/main/AI-Projects/VidBrain) | Ask questions about a YouTube video using its transcript and semantic retrieval | Streamlit, FAISS, embeddings, Groq |
+| [VidBrain](https://github.com/Viraj25789/Ai-Ml/tree/main/AI-Projects/VidBrain) · [Live demo](https://hhq5vnpgvfnttshni3fgrl.streamlit.app/) | Ask questions about a YouTube video using its transcript and semantic retrieval | Streamlit, FAISS, embeddings, Groq |
 | [CineMagic](https://github.com/Viraj25789/CineMagic) | Movie ticket booking demo with seat selection and transactional reservations | PHP, MySQL, Bootstrap |
 
 More projects are grouped in the [AI, Data Analytics and Machine Learning repository](https://github.com/Viraj25789/Ai-Ml). Smaller exercises and learning notes are in [Learning Lab](https://github.com/Viraj25789/Learnings).
