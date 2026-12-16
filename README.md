@@ -10,6 +10,10 @@ I build practical applications and experiments using Python, data tools and web 
 - **GitHub:** [github.com/Viraj25789](https://github.com/Viraj25789)
 - **LinkedIn:** [linkedin.com/in/viraj25789](https://www.linkedin.com/in/viraj25789/)
 
+## Run projects on your own computer
+
+Use the [Windows project setup guide](PROJECT_RUN_GUIDE.md) for beginner-friendly local setup steps, commands, database setup and troubleshooting.
+
 ## Featured projects
 
 | Project | What it does | Main tools |
