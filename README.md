@@ -21,7 +21,7 @@ Use the [Windows project setup guide](PROJECT_RUN_GUIDE.md) for beginner-friendl
 | Project | What it does | Main tools |
 |---|---|---|
 | [RetailIQ](https://github.com/Viraj25789/Ai-Ml/tree/main/Data-Analytics/RetailIQ) · [Live demo](https://3n8ydxzcetya44d2igw85x.streamlit.app/) | Retail dashboard, SQL reporting, customer segmentation and four documented development versions | Python, SQL, Streamlit, Pandas |
-| [Store Analytics](https://github.com/Viraj25789/Store-Analytics) | Sales and profit dashboard with trends, category analysis and a simple baseline forecast | Flask, Pandas, Plotly |
+| [Store Analytics](https://github.com/Viraj25789/Store-Analytics) · [Live demo](https://store-analytics-dashboard-ta3y.onrender.com/) | Sales and profit dashboard with trends, category analysis and a simple baseline forecast | Flask, Pandas, Plotly |
 | [FinFlow](https://github.com/Viraj25789/FinFlow) | Personal finance tracker for expenses, income, budgets and savings goals | Flask, SQLite, SQLAlchemy |
 | [Bookstall World](https://github.com/Viraj25789/Bookstall-World) | Bookstore demo with search, cart, inventory, orders and basic recommendation logic | Flask, SQLAlchemy, PostgreSQL |
 | [VidBrain](https://github.com/Viraj25789/Ai-Ml/tree/main/AI-Projects/VidBrain) · [Live demo](https://hhq5vnpgvfnttshni3fgrl.streamlit.app/) | Ask questions about a YouTube video using its transcript and semantic retrieval | Streamlit, FAISS, embeddings, Groq |
