@@ -6,7 +6,7 @@ I build practical applications and experiments using Python, data tools and web 
 
 - **Looking for:** entry-level Python Developer, Data Analyst and applied AI/ML opportunities
 - **Based in:** Bhavnagar, Gujarat, India
-- **Portfolio website:** [Open portfolio](https://viraj25789.github.io/) *(available after GitHub Pages is enabled and the deployment workflow succeeds)*
+- **Portfolio website:** GitHub Pages setup instructions are in [PORTFOLIO_SETUP.md](PORTFOLIO_SETUP.md). Expected address after publishing: `https://viraj25789.github.io/`.
 - **GitHub:** [github.com/Viraj25789](https://github.com/Viraj25789)
 - **LinkedIn:** [linkedin.com/in/viraj25789](https://www.linkedin.com/in/viraj25789/)
 
