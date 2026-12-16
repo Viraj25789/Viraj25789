@@ -11,6 +11,7 @@ I'm interested in entry-level opportunities in **Python development, Data Analyt
 | Project | What it demonstrates |
 |---|---|
 | [Python, Data Analytics & AI/ML Portfolio](https://github.com/Viraj25789/Ai-Ml) | Data pipelines, SQL analytics, machine learning, RAG, and recommendation systems |
+| [RetailIQ](https://github.com/Viraj25789/Ai-Ml/tree/main/Data-Analytics/RetailIQ) | Retail dashboard, SQL analytics, TF-IDF query retrieval, RFM segmentation, and optional AI-generated SQL |
 | [Store Analytics](https://github.com/Viraj25789/Store-Analytics) | Sales KPIs, data cleaning, monthly trends, profit analysis, and a trend-based forecast |
 | [FinFlow](https://github.com/Viraj25789/FinFlow) | Flask application for income, expenses, budgets, and savings goals |
 | [Bookstall World](https://github.com/Viraj25789/Bookstall-World) | Flask bookstore with cart, inventory, orders, and recommendation logic |
