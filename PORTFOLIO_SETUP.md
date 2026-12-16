@@ -24,8 +24,8 @@ One-time GitHub setting:
 
 1. Open https://github.com/Viraj25789/Viraj25789/settings/pages.
 2. Under **Build and deployment → Source**, select **GitHub Actions**.
-3. Open the **Actions** tab and check **Deploy portfolio to GitHub Pages**.
-4. If the workflow has not run, select **Run workflow** on the `main` branch.
+3. Save the setting.
+4. Open the **Actions** tab and check **Deploy portfolio to GitHub Pages**. The next push to `main` will publish the site; you can also select **Run workflow**.
 
 After a successful deployment, GitHub displays the published address in the Pages settings and workflow deployment. The expected address is https://viraj25789.github.io/; use it only after deployment succeeds.
 
