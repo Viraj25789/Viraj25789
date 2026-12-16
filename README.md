@@ -31,11 +31,11 @@ More practice and smaller experiments are available in [Learnings](https://githu
 
 I also have project experience with JavaScript, HTML/CSS, PHP, and Bootstrap.
 
-## Experience
+## Practical learning experience
 
-**Python Developer Intern — Softwings Infotech**
+**Guided Python Development Learning | Jan–Apr 2026**
 
-Contributed to recommendation-system development and worked in a collaborative software-development environment.
+Practised Python application development, ran and checked work locally, and shared regular progress updates with a mentor. This was a guided learning experience, not a formal employment claim.
 
 ## How I approach projects
 
