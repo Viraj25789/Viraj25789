@@ -34,7 +34,7 @@ I build practical applications and experiments using Python, data tools and web 
 | [Customer Churn Prediction](https://github.com/Viraj25789/Ai-Ml/tree/main/Machine-Learning/Customer%20Churn%20Prediction) | Classification model comparison and imbalanced-data evaluation | [Live app](https://kngrtjevnw9mbd9uovjqlm.streamlit.app/) |
 | [Customer Churn Intelligence](https://github.com/Viraj25789/Ai-Ml/tree/main/Machine-Learning/Customer%20Churn%20Intelligence) | Churn analysis and leakage-aware modelling workflow | [Live app](https://nz7dd3uw6nrx79egne9ayn.streamlit.app/) |
 | [Heart Disease Prediction](https://github.com/Viraj25789/Ai-Ml/tree/main/Machine-Learning/Heart_Disease_Prediction) | Educational classification pipeline and interactive demo | [Live app](https://hpgamp6ntx2a3erhvh9gqc8.streamlit.app/) |
-| [Ford Car Price Prediction](https://github.com/Viraj25789/Ai-Ml/tree/main/Machine-Learning/Car%20Price%20Prediction) | Regression pipeline with numeric and categorical preprocessing | Deployment previously verified; see project README |
+| [Ford Car Price Prediction](https://github.com/Viraj25789/Ai-Ml/tree/main/Machine-Learning/Car%20Price%20Prediction) | Regression pipeline with numeric and categorical preprocessing | Local demo instructions only; no current public deployment |
 
 More AI, data analytics and machine-learning work is grouped in [Ai-Ml](https://github.com/Viraj25789/Ai-Ml). Smaller exercises and learning notes are in [Learning Lab](https://github.com/Viraj25789/Learnings). The [AI Teaching Assistant](https://github.com/Viraj25789/Ai-Ml/tree/main/AI-Projects/AI%20Teaching%20Assistant) is a local-first project that requires Whisper, FFmpeg and Ollama.
 
