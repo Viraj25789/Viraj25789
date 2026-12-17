@@ -26,3 +26,34 @@
 @media(max-width:700px){.hero h1{font-size:clamp(4.5rem,16vw,6.8rem)}.skill-stage{height:410px;max-width:540px}.ring-a{width:310px;height:310px}.ring-b{width:235px;height:235px}.skill-core{width:140px;height:140px}.skill-float{width:66px;height:66px}.sf1{left:23%;top:5%}.sf2{right:23%;top:3%}.sf3{right:2%;top:37%}.sf4{right:16%;bottom:5%}.sf5{left:43%;bottom:0}.sf6{left:16%;bottom:7%}.sf7{left:2%;top:38%}.sf8{right:4%;top:15%}.sf9{left:4%;top:15%}.sf10{right:10%;bottom:28%}}
 @media(max-width:430px){.skill-stage{height:360px;margin-top:0}.ring-a{width:270px;height:270px}.ring-b{width:205px;height:205px}.skill-core{width:122px;height:122px}.skill-core strong{font-size:1rem}.skill-float{width:58px;height:58px}.skill-float b{font-size:.9rem}.skill-float span{font-size:.42rem}.sf1{left:21%;top:3%}.sf2{right:20%;top:2%}.sf3{right:0;top:36%}.sf4{right:12%;bottom:4%}.sf5{left:42%;bottom:0}.sf6{left:12%;bottom:5%}.sf7{left:0;top:38%}.sf8{right:0;top:13%}.sf9{left:0;top:13%}.sf10{right:7%;bottom:26%}.skill-caption{font-size:.5rem;gap:8px 12px}}
 @media(prefers-reduced-motion:reduce){.skill-float,.ring-b{animation:none!important}}
+
+/* Orbital motion: both atom-inspired illustrations rotate around their own centres */
+.hero-art .orbit-one{animation:hero-orbit-spin 34s linear infinite}
+.hero-art .orbit-two{animation:hero-orbit-spin-reverse 46s linear infinite}
+.hero-art .orbit-three{animation:hero-orbit-spin 70s linear infinite}
+.skill-ring.ring-a{animation:ring-spin 72s linear infinite}
+.skill-ring.ring-b{animation:ring-spin-reverse 48s linear infinite}
+.skill-float{
+  top:auto;right:auto;bottom:auto;left:auto;
+  offset-path:ellipse(35% 40% at 50% 50%);
+  offset-anchor:center;
+  offset-rotate:0deg;
+  animation:skill-orbit 34s linear infinite;
+}
+.sf1{offset-distance:0%;animation-delay:0s}
+.sf2{offset-distance:10%;animation-delay:-3.4s}
+.sf3{offset-distance:20%;animation-delay:-6.8s}
+.sf4{offset-distance:30%;animation-delay:-10.2s}
+.sf5{offset-distance:40%;animation-delay:-13.6s}
+.sf6{offset-distance:50%;animation-delay:-17s}
+.sf7{offset-distance:60%;animation-delay:-20.4s}
+.sf8{offset-distance:70%;animation-delay:-23.8s}
+.sf9{offset-distance:80%;animation-delay:-27.2s}
+.sf10{offset-distance:90%;animation-delay:-30.6s}
+@keyframes hero-orbit-spin{from{transform:rotate(-24deg)}to{transform:rotate(336deg)}}
+@keyframes hero-orbit-spin-reverse{from{transform:rotate(48deg)}to{transform:rotate(-312deg)}}
+@keyframes ring-spin-reverse{from{transform:rotate(0)}to{transform:rotate(-360deg)}}
+@keyframes skill-orbit{from{offset-distance:0%}to{offset-distance:100%}}
+@media(max-width:700px){.skill-float{offset-path:ellipse(37% 39% at 50% 50%)}}
+@media(max-width:430px){.skill-float{offset-path:ellipse(39% 38% at 50% 50%)}}
+@media(prefers-reduced-motion:reduce){.hero-art .orbit,.skill-ring,.skill-float{animation:none!important}}
