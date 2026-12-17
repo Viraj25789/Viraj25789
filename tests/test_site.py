@@ -47,7 +47,7 @@ class PortfolioSiteTests(unittest.TestCase):
         self.assertEqual(self.parser.heading_count, 1)
 
     def test_stylesheet_exists_and_is_linked(self):
-        self.assertIn('href="styles.css"', self.html)
+        self.assertRegex(self.html, r'href="styles\.css(?:\?[^\"]*)?"')
         self.assertTrue((ROOT / "styles.css").is_file())
 
     def test_navigation_targets_exist(self):
