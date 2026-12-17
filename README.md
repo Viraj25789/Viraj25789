@@ -8,29 +8,35 @@ I build practical applications and experiments using Python, data tools and web 
 
 - **Looking for:** entry-level Python Developer, Data Analyst and applied AI/ML opportunities
 - **Based in:** Bhavnagar, Gujarat, India
-- **Portfolio website:** GitHub Pages setup instructions are in [PORTFOLIO_SETUP.md](PORTFOLIO_SETUP.md). Live portfolio: [https://viraj25789.github.io/Viraj25789/](https://viraj25789.github.io/Viraj25789/).
+- **Portfolio website:** [Open portfolio](https://viraj25789.github.io/Viraj25789/) · [Setup instructions](PORTFOLIO_SETUP.md)
 - **GitHub:** [github.com/Viraj25789](https://github.com/Viraj25789)
 - **LinkedIn:** [linkedin.com/in/viraj25789](https://www.linkedin.com/in/viraj25789/)
 
-## Run projects on your own computer
-
-Use the [Windows project setup guide](PROJECT_RUN_GUIDE.md) for beginner-friendly local setup steps, commands, database setup and troubleshooting.
-
 ## Featured projects
 
-| Project | What it does | Main tools |
+| Project | What it does | Main tools | Demo |
+|---|---|---|---|
+| [RetailIQ](https://github.com/Viraj25789/Ai-Ml/tree/main/Data-Analytics/RetailIQ) | Retail dashboard, SQL reporting, customer segmentation and documented development versions | Python, SQL, Streamlit, Pandas | [Live app](https://3n8ydxzcetya44d2igw85x.streamlit.app/) |
+| [VidBrain](https://github.com/Viraj25789/Ai-Ml/tree/main/AI-Projects/VidBrain) | Ask questions about a YouTube video using transcript retrieval | Streamlit, FAISS, embeddings, Groq | [Live app](https://hhq5vnpgvfnttshni3fgrl.streamlit.app/) |
+| [Store Analytics](https://github.com/Viraj25789/Store-Analytics) | Sales and profit dashboard with trends, category analysis and a simple baseline forecast | Flask, Pandas, Plotly | [Live app](https://store-analytics-dashboard-ta3y.onrender.com/) |
+| [FinFlow](https://github.com/Viraj25789/FinFlow) | Personal finance tracker for expenses, income, budgets and savings goals | Flask, SQLAlchemy, PostgreSQL | [Live app](https://finflow-rtk1.onrender.com/) |
+| [Bookstall World](https://github.com/Viraj25789/Bookstall-World) | Bookstore demo with search, cart, inventory, orders and basic recommendation logic | Flask, SQLAlchemy, PostgreSQL | [Live app](https://bookstall-world.onrender.com/) |
+| [CineMagic](https://github.com/Viraj25789/CineMagic) | Movie ticket booking demo with seat selection and transactional reservations | PHP, MySQL, Bootstrap | [Live app](https://cinemagic.gamer.free/) |
+| [Market Basket Recommendation](https://github.com/Viraj25789/Ai-Ml/tree/main/Recommendation%20Systems/The%20Market%20Basket%20And%20Bucket%20Recommendation%20System) | Association rules, collaborative filtering and next-item recommendations | Python, Pandas, MLxtend, Flask | [Live app](https://market-basket-recommendation-demo.onrender.com/) |
+| [BMI Calculator](https://github.com/Viraj25789/BMI-Calculator) | Calculates BMI and saves validated measurements to MySQL | PHP, MySQL, HTML, CSS, JavaScript | [Live app](https://bmi-calculator-2.42web.io/) |
+
+## More data and machine-learning projects
+
+| Project | Focus | Demo |
 |---|---|---|
-| [RetailIQ](https://github.com/Viraj25789/Ai-Ml/tree/main/Data-Analytics/RetailIQ) · [Live demo](https://3n8ydxzcetya44d2igw85x.streamlit.app/) | Retail dashboard, SQL reporting, customer segmentation and four documented development versions | Python, SQL, Streamlit, Pandas |
-| [Store Analytics](https://github.com/Viraj25789/Store-Analytics) · [Live demo](https://store-analytics-dashboard-ta3y.onrender.com/) | Sales and profit dashboard with trends, category analysis and a simple baseline forecast | Flask, Pandas, Plotly |
-| [FinFlow](https://github.com/Viraj25789/FinFlow) · [Live demo](https://finflow-rtk1.onrender.com/) | Personal finance tracker for expenses, income, budgets and savings goals | Flask, SQLite, SQLAlchemy |
-| [Bookstall World](https://github.com/Viraj25789/Bookstall-World) · [Live demo](https://bookstall-world.onrender.com/) | Bookstore demo with search, cart, inventory, orders and basic recommendation logic | Flask, SQLAlchemy, PostgreSQL |
-| [VidBrain](https://github.com/Viraj25789/Ai-Ml/tree/main/AI-Projects/VidBrain) · [Live demo](https://hhq5vnpgvfnttshni3fgrl.streamlit.app/) | Ask questions about a YouTube video using its transcript and semantic retrieval | Streamlit, FAISS, embeddings, Groq |
-| [CineMagic](https://github.com/Viraj25789/CineMagic) | Movie ticket booking demo with seat selection and transactional reservations | PHP, MySQL, Bootstrap |
-| [BMI Calculator](https://github.com/Viraj25789/BMI-Calculator) · [Live demo](https://bmi-calculator-2.42web.io/) | Calculates BMI from height and weight and saves validated records to MySQL | PHP, MySQL, HTML, CSS, JavaScript |
+| [Book Price Intelligence](https://github.com/Viraj25789/Ai-Ml/tree/main/Data-Analytics/Book%20Price%20Intelligence/version_4) | Web scraping, data cleaning, SQLite storage and catalog analysis | [Live app](https://nqzuequ5b5pk2tccv52esw.streamlit.app/) |
+| [Crypto Market Intelligence](https://github.com/Viraj25789/Ai-Ml/tree/main/Data-Analytics/Crypto%20Market%20Pipeline/version_2) | Public API extraction, validation and market analysis | [Live app](https://3zwwfuschbdosfc93vmgw5.streamlit.app/) |
+| [Customer Churn Prediction](https://github.com/Viraj25789/Ai-Ml/tree/main/Machine-Learning/Customer%20Churn%20Prediction) | Classification model comparison and imbalanced-data evaluation | [Live app](https://kngrtjevnw9mbd9uovjqlm.streamlit.app/) |
+| [Customer Churn Intelligence](https://github.com/Viraj25789/Ai-Ml/tree/main/Machine-Learning/Customer%20Churn%20Intelligence) | Churn analysis and leakage-aware modelling workflow | [Live app](https://nz7dd3uw6nrx79egne9ayn.streamlit.app/) |
+| [Heart Disease Prediction](https://github.com/Viraj25789/Ai-Ml/tree/main/Machine-Learning/Heart_Disease_Prediction) | Educational classification pipeline and interactive demo | [Live app](https://hpgamp6ntx2a3erhvh9gqc8.streamlit.app/) |
+| [Ford Car Price Prediction](https://github.com/Viraj25789/Ai-Ml/tree/main/Machine-Learning/Car%20Price%20Prediction) | Regression pipeline with numeric and categorical preprocessing | Deployment previously verified; see project README |
 
-| [Market Basket Recommendation](https://github.com/Viraj25789/Ai-Ml/tree/main/Recommendation%20Systems/The%20Market%20Basket%20And%20Bucket%20Recommendation%20System) · [Live demo](https://market-basket-recommendation-demo.onrender.com/) | Product recommendations using basket patterns | Python, Pandas, MLxtend, Flask |
-
-More projects are grouped in the [AI, Data Analytics and Machine Learning repository](https://github.com/Viraj25789/Ai-Ml). Smaller exercises and learning notes are in [Learning Lab](https://github.com/Viraj25789/Learnings).
+More AI, data analytics and machine-learning work is grouped in [Ai-Ml](https://github.com/Viraj25789/Ai-Ml). Smaller exercises and learning notes are in [Learning Lab](https://github.com/Viraj25789/Learnings). The [AI Teaching Assistant](https://github.com/Viraj25789/Ai-Ml/tree/main/AI-Projects/AI%20Teaching%20Assistant) is a local-first project that requires Whisper, FFmpeg and Ollama.
 
 ## Skills and tools
 
