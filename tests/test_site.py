@@ -56,7 +56,7 @@ class PortfolioSiteTests(unittest.TestCase):
                 self.assertIn(href[1:], self.parser.ids)
 
     def test_key_sections_exist(self):
-        for section in ("top", "projects", "skills", "approach", "contact"):
+        for section in ("home", "work", "stack", "process", "contact"):
             self.assertIn(section, self.parser.ids)
 
     def test_styles_include_mobile_layout(self):
