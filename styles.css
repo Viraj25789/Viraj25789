@@ -57,3 +57,54 @@
 @media(max-width:700px){.skill-float{offset-path:ellipse(37% 39% at 50% 50%)}}
 @media(max-width:430px){.skill-float{offset-path:ellipse(39% 38% at 50% 50%)}}
 @media(prefers-reduced-motion:reduce){.hero-art .orbit,.skill-ring,.skill-float{animation:none!important}}
+
+
+/* Continuous planet-style motion: visible satellites travel around each orbital ring */
+.hero-art .orbit,
+.skill-ring{position:absolute}
+.hero-art .orbit::before,
+.hero-art .orbit::after,
+.skill-ring::before,
+.skill-ring::after{
+  content:"";
+  position:absolute;
+  display:block;
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--lime);
+  box-shadow:0 0 10px #c7f36b,0 0 22px #c7f36b88;
+}
+.hero-art .orbit::before,
+.skill-ring::before{top:50%;left:-5px;transform:translateY(-50%)}
+.hero-art .orbit::after,
+.skill-ring::after{right:-4px;top:50%;width:6px;height:6px;background:var(--violet);box-shadow:0 0 12px #a99aff}
+.hero-art .orbit-one{animation:hero-orbit-spin 22s linear infinite}
+.hero-art .orbit-two{animation:hero-orbit-spin-reverse 29s linear infinite}
+.hero-art .orbit-three{animation:hero-orbit-spin 42s linear infinite}
+.skill-ring.ring-a{animation:ring-spin 34s linear infinite}
+.skill-ring.ring-b{animation:ring-spin-reverse 23s linear infinite}
+.skill-float{
+  offset-path:ellipse(35% 40% at 50% 50%);
+  offset-anchor:center;
+  offset-rotate:0deg;
+  animation:skill-orbit 24s linear infinite;
+  will-change:offset-distance;
+}
+.sf1{offset-distance:0%;animation-delay:0s}
+.sf2{offset-distance:10%;animation-delay:-2.4s}
+.sf3{offset-distance:20%;animation-delay:-4.8s}
+.sf4{offset-distance:30%;animation-delay:-7.2s}
+.sf5{offset-distance:40%;animation-delay:-9.6s}
+.sf6{offset-distance:50%;animation-delay:-12s}
+.sf7{offset-distance:60%;animation-delay:-14.4s}
+.sf8{offset-distance:70%;animation-delay:-16.8s}
+.sf9{offset-distance:80%;animation-delay:-19.2s}
+.sf10{offset-distance:90%;animation-delay:-21.6s}
+@keyframes skill-orbit{from{offset-distance:0%}to{offset-distance:100%}}
+@media(max-width:700px){.skill-float{offset-path:ellipse(37% 39% at 50% 50%)}}
+@media(max-width:430px){.skill-float{offset-path:ellipse(39% 38% at 50% 50%)}}
+@media(prefers-reduced-motion:reduce){
+  .hero-art .orbit,.skill-ring,.skill-float{animation:none!important}
+  .hero-art .orbit::before,.hero-art .orbit::after,.skill-ring::before,.skill-ring::after{display:none}
+}
