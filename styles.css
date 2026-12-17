@@ -108,3 +108,49 @@
   .hero-art .orbit,.skill-ring,.skill-float{animation:none!important}
   .hero-art .orbit::before,.hero-art .orbit::after,.skill-ring::before,.skill-ring::after{display:none}
 }
+
+
+/* Reliable circular satellite motion using transform animation */
+.skill-stage{position:relative;overflow:visible}
+.skill-float{
+  top:50%!important;
+  left:50%!important;
+  right:auto!important;
+  bottom:auto!important;
+  offset-path:none!important;
+  offset-distance:0!important;
+  transform-origin:center center;
+  animation:skill-planet-orbit 28s linear infinite!important;
+  will-change:transform;
+  margin:0;
+}
+.sf1{--orbit-delay:0s}
+.sf2{--orbit-delay:-2.8s}
+.sf3{--orbit-delay:-5.6s}
+.sf4{--orbit-delay:-8.4s}
+.sf5{--orbit-delay:-11.2s}
+.sf6{--orbit-delay:-14s}
+.sf7{--orbit-delay:-16.8s}
+.sf8{--orbit-delay:-19.6s}
+.sf9{--orbit-delay:-22.4s}
+.sf10{--orbit-delay:-25.2s}
+.skill-float{animation-delay:var(--orbit-delay)!important}
+@keyframes skill-planet-orbit{
+  from{transform:translate(-50%,-50%) rotate(0deg) translateX(190px) rotate(0deg)}
+  to{transform:translate(-50%,-50%) rotate(360deg) translateX(190px) rotate(-360deg)}
+}
+@media(max-width:700px){
+  @keyframes skill-planet-orbit{
+    from{transform:translate(-50%,-50%) rotate(0deg) translateX(150px) rotate(0deg)}
+    to{transform:translate(-50%,-50%) rotate(360deg) translateX(150px) rotate(-360deg)}
+  }
+}
+@media(max-width:430px){
+  @keyframes skill-planet-orbit{
+    from{transform:translate(-50%,-50%) rotate(0deg) translateX(130px) rotate(0deg)}
+    to{transform:translate(-50%,-50%) rotate(360deg) translateX(130px) rotate(-360deg)}
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .skill-float{animation:none!important;transform:translate(-50%,-50%)!important}
+}
