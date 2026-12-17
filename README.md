@@ -25,7 +25,7 @@ Use the [Windows project setup guide](PROJECT_RUN_GUIDE.md) for beginner-friendl
 | [FinFlow](https://github.com/Viraj25789/FinFlow) · [Live demo](https://finflow-rtk1.onrender.com/) | Personal finance tracker for expenses, income, budgets and savings goals | Flask, SQLite, SQLAlchemy |
 | [Bookstall World](https://github.com/Viraj25789/Bookstall-World) · [Live demo](https://bookstall-world.onrender.com/) | Bookstore demo with search, cart, inventory, orders and basic recommendation logic | Flask, SQLAlchemy, PostgreSQL |
 | [VidBrain](https://github.com/Viraj25789/Ai-Ml/tree/main/AI-Projects/VidBrain) · [Live demo](https://hhq5vnpgvfnttshni3fgrl.streamlit.app/) | Ask questions about a YouTube video using its transcript and semantic retrieval | Streamlit, FAISS, embeddings, Groq |
-| [CineMagic](https://github.com/Viraj25789/CineMagic) · [InfinityFree-hosted project](https://github.com/Viraj25789/CineMagic) | Movie ticket booking demo with seat selection and transactional reservations | PHP, MySQL, Bootstrap |
+| [CineMagic](https://github.com/Viraj25789/CineMagic) | Movie ticket booking demo with seat selection and transactional reservations | PHP, MySQL, Bootstrap |
 
 | [Market Basket Recommendation](https://github.com/Viraj25789/Ai-Ml/tree/main/Recommendation%20Systems/The%20Market%20Basket%20And%20Bucket%20Recommendation%20System) · [Live demo](https://market-basket-recommendation-demo.onrender.com/) | Product recommendations using basket patterns | Python, Pandas, MLxtend, Flask |
 
