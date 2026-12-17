@@ -8,7 +8,7 @@ I build practical applications and experiments using Python, data tools and web 
 
 - **Looking for:** entry-level Python Developer, Data Analyst and applied AI/ML opportunities
 - **Based in:** Bhavnagar, Gujarat, India
-- **Portfolio website:** GitHub Pages setup instructions are in [PORTFOLIO_SETUP.md](PORTFOLIO_SETUP.md). Expected address after publishing: `https://viraj25789.github.io/`.
+- **Portfolio website:** GitHub Pages setup instructions are in [PORTFOLIO_SETUP.md](PORTFOLIO_SETUP.md). Live portfolio: [https://viraj25789.github.io/Viraj25789/](https://viraj25789.github.io/Viraj25789/).
 - **GitHub:** [github.com/Viraj25789](https://github.com/Viraj25789)
 - **LinkedIn:** [linkedin.com/in/viraj25789](https://www.linkedin.com/in/viraj25789/)
 
@@ -26,6 +26,7 @@ Use the [Windows project setup guide](PROJECT_RUN_GUIDE.md) for beginner-friendl
 | [Bookstall World](https://github.com/Viraj25789/Bookstall-World) · [Live demo](https://bookstall-world.onrender.com/) | Bookstore demo with search, cart, inventory, orders and basic recommendation logic | Flask, SQLAlchemy, PostgreSQL |
 | [VidBrain](https://github.com/Viraj25789/Ai-Ml/tree/main/AI-Projects/VidBrain) · [Live demo](https://hhq5vnpgvfnttshni3fgrl.streamlit.app/) | Ask questions about a YouTube video using its transcript and semantic retrieval | Streamlit, FAISS, embeddings, Groq |
 | [CineMagic](https://github.com/Viraj25789/CineMagic) | Movie ticket booking demo with seat selection and transactional reservations | PHP, MySQL, Bootstrap |
+| [BMI Calculator](https://github.com/Viraj25789/BMI-Calculator) · [Live demo](https://bmi-calculator-2.42web.io/) | Calculates BMI from height and weight and saves validated records to MySQL | PHP, MySQL, HTML, CSS, JavaScript |
 
 | [Market Basket Recommendation](https://github.com/Viraj25789/Ai-Ml/tree/main/Recommendation%20Systems/The%20Market%20Basket%20And%20Bucket%20Recommendation%20System) · [Live demo](https://market-basket-recommendation-demo.onrender.com/) | Product recommendations using basket patterns | Python, Pandas, MLxtend, Flask |
 
